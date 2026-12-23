@@ -32,7 +32,7 @@ VALIDATE(){
 }
 
 
-dnf list installed mysql
+dnf list installed mysql &>>$LOG_FILE
 
 # check already installed or not. if Installed $? is 0, then 
 # If not installed $? is not 0. expression is true
