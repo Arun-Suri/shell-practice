@@ -60,14 +60,14 @@ else
 fi
 
 
-dnf list installed python3 |tee -a $LOG_FILE
+dnf list installed python3 &>>$LOG_FILE
 
 # check already installed or not. if Installed $? is 0, then 
 # If not installed $? is not 0. expression is true
 if [ $? -ne 0 ]
 then
     echo "python3 is not installed... going to install it" |tee -a $LOG_FILE
-    dnf install python3 -y |tee -a $LOG_FILE
+    dnf install python3 -y &>>$LOG_FILE
     VALIDATE $? "python3"
 else
     echo -e "Nothing to do python3... $Y already installed...$N"|tee -a $LOG_FILE
