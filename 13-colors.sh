@@ -54,15 +54,15 @@ else
 fi
 
 
-dnf list installed pyhton3
+dnf list installed python3
 
 # check already installed or not. if Installed $? is 0, then 
 # If not installed $? is not 0. expression is true
 if [ $? -ne 0 ]
 then
-    echo "pyhton3 is not installed... going to install it"
-    dnf install pyhton3 -y
-    VALIDATE $? "pyhton3"
+    echo "python3 is not installed... going to install it"
+    dnf install python3 -y
+    VALIDATE $? "python3"
 else
-    echo -e "Nothing to do pyhton3... $Y already installed...$N"
+    echo -e "Nothing to do python3... $Y already installed...$N"
 fi
