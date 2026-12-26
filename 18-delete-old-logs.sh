@@ -34,7 +34,7 @@ echo "Script started executing at $(date)" |tee -a $LOG_FILE
 
 FILES_TO_DELETE=$(find $SOURCE_DIR -name "*.log" -mtime +14)
 
-while IFS = read -r line
+while IFS= read -r line
 do
    echo "Deleting file: $filepath"
    rm -rf $filepath
